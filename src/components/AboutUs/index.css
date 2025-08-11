@@ -1,0 +1,50 @@
+.about-us {
+    padding: 40px 100px;
+    background-image: url(../../assets/images/banner-images/body.png);
+    background-position: top left;
+    background-repeat: no-repeat;
+  }
+  
+  .about-us-main {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  .about-us-1 span{
+    font-weight: 600;
+    line-height: 30px;
+    text-align: left;
+    color: rgba(68, 68, 68, 1);
+    font-size: 26px;
+
+  }
+  
+  .about-us-1 h2{
+    text-align: left;
+  }
+  
+  .about-us-1 h2 span{ 
+    color: rgba(5, 128, 176, 1);
+    font-size: 48px;
+    font-weight: 700;
+    ;
+  }
+  
+  .about-us-1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 50%;
+  }
+  .about-us-2 {
+    width: 50%;
+  }
+  .about-us-2 img{
+    width: 100%;
+  }
+  
+  .about-us-1 a button {
+    margin-top: 15px;
+  }
+  

@@ -1,0 +1,17 @@
+@media only screen and (max-width: 767px) {
+    .row_title_image {
+        padding-left: 20px;
+    }
+    .PartnerLogo {
+        padding-top: 40px;
+    }
+    .slide_partner {
+        margin-left: 0;
+    }
+    .slide_partner_wrapper img {
+        width: 800px;
+    }
+    .row_title_image {
+        display: block;
+    }
+}

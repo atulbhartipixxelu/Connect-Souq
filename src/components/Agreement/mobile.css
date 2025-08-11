@@ -1,0 +1,50 @@
+@media only screen and (max-width:767px){
+    .Agreement {
+        display: flex;
+        padding: 40px 20px;
+        gap: 50px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .Agreement-1 {
+        width: 100%;
+        padding: 20px 0px;
+        order: 2;
+    }
+    .Agreement-2 {
+        width: 100%;
+    }
+    .Agreement video {
+        height: 300px;
+    }
+    .Agreement {
+        padding: 40px 20px 60px;
+        gap: 15px;
+        flex-wrap: wrap-reverse;
+        background: #f9f9f9;
+    }
+    .Agreement-2 ul li {
+        font-size: 16px;
+        line-height: 25px;
+    }
+
+}
+
+@media only screen and (min-width:768px) and (max-width:1024px){
+    .Agreement {
+        display: block;
+        padding: 40px;
+    }
+
+    .Agreement-1 {
+        width: 100%;
+        padding: 20px 0px;
+    }
+    .Agreement-2 {
+        width: 100%;
+        padding: 20px 0px;
+    }
+    .Agreement video {
+        height: 400px;
+    }
+}

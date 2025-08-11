@@ -1,0 +1,66 @@
+@media only screen and (max-width:767px){
+    .blog-section {
+        padding: 40px 20px 80px;
+    }
+
+    .blog-card {
+        margin-bottom: 25px;
+    }
+    .blog-cards-container {
+        display: block;
+    }
+    .blog-section {
+        margin-bottom: 0px;
+    }
+
+    p.width_bloger {
+        width: 100%;
+        margin: 15px auto 30px;
+    }
+    section.blog-section .slick-next {
+        right: 28px !important;
+        top: auto;
+        bottom: -10px;
+      }
+      section.blog-section .slick-prev {
+        left: 0px !important;
+        top: auto;
+        bottom: -10px;
+      }
+      
+
+
+
+
+
+}
+
+
+
+@media only screen and (min-width:768px) and (max-width: 1024px) {
+
+    .BusinessPartner {
+        width: 92%;
+    }
+    .interView_Network {
+        flex-direction: column;
+    }
+    .Network {
+        padding: 50px 20px;
+    }
+    .network_heading {
+        width: 92%;
+    }
+    .Network_profile-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .G_Pavilion .profile-img {
+        width: 55px;
+        height: 55px;
+    }
+    p.width_bloger {
+        width: 100%;
+        margin: 15px auto 50px;
+    }
+
+}

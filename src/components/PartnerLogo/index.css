@@ -1,0 +1,36 @@
+.PartnerLogo {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.slide_partner_wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.slide_partner {
+    display: flex;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    white-space: nowrap;
+    width: 100%;
+    margin-left: 25px;
+}
+
+.slide_partner img {
+    height: 100px; 
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+.row_title_image {
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+}
+
+.slide_partner_wrapper img {
+    width: 100%;
+}

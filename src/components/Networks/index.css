@@ -1,0 +1,11 @@
+.Network {
+    padding: 100px;
+}
+.network_heading {
+    text-align: center;
+    width: 55%;
+    margin: 0 auto;
+}
+.network_heading p {
+    margin: 20px;
+}

@@ -1,0 +1,72 @@
+@media only screen and (max-width: 767px) {
+
+    .interView_Network {
+        flex-wrap: wrap;
+    }
+
+    .BusinessPartner {
+        width: 100%;
+    }
+
+    .Network {
+        padding: 50px 20px;
+    }
+
+    body .network_heading {
+        width: 100%;
+    }
+
+    body .Network_profile-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body .BusinessPartner {
+        width: 90%;
+        padding: 20px 20px;
+    }
+
+    .G_Pavilion_content p.description {
+        margin-bottom: 10px;
+    }
+    body .Network_profile-card {
+        display: block;
+    }
+    .business-partner-steps {
+        padding: 10px;
+        margin: 15px 0 16px;
+    }
+    body .business-partner-steps ul li {
+        font-size: 13px;
+        padding-bottom: 6px;
+    }
+
+    body .business-partner-footer p {
+        font-size: 14px;
+        margin-top: 20px;
+    }
+    .business-partner-header p.subtitle {
+        font-size: 16px;
+        line-height: 25px;
+    }
+    .technology_partner .profile-slider {
+        margin: 15px 0;
+    }
+    body .technology_partner .profile-slider .slider-track {
+        display: grid;
+        grid-template-columns: repeat(3, 3fr);
+    }
+    body .technology_partner .profile-slider .slider-track {
+        gap: 15px;
+    }
+    .interView_Network .profile-slider img.profile-img {
+        width: 70px;
+    }
+    body .technology_partner .profile-slider {
+        margin: 25px 0;
+    }
+    body .Network_profile-card img {
+        width: auto;
+        height: auto;
+    }
+
+}

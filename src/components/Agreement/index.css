@@ -1,0 +1,43 @@
+.Agreement {
+    display: flex;
+    padding: 100px;
+    gap: 50px;
+    align-items: center;
+}
+.Agreement video {
+    width: 100%;
+    border-radius: 20px;
+    height: 600px;
+    object-fit: cover;
+}
+.Agreement-2 ul li{
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+
+.Agreement-1 {
+    width: 50%;
+    padding: 20px 0px;
+}
+.Agreement-2{
+    width: 50%;
+}
+
+.Agreement-2 p {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.Agreement-2 ul {
+    padding: 0 10px;
+}
+
+.Agreement-2 ul li {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+}
+
+.Agreement-2 button.button {
+    margin-top: 40px;
+    display: block;
+}

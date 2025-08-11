@@ -1,0 +1,24 @@
+@media only screen and (max-width:767px){
+    .world_map {
+        padding: 20px;
+    }
+    .world_description {
+        text-align: center;
+        width: 100%;
+        margin: 0 auto 20px;
+    }
+    .world-event {
+        margin: 20px 0;
+    }
+}
+@media only screen and (min-width:768px) and (max-width:1024px) {
+    .world_map {
+        padding: 40px;
+    }
+
+    .world_description {
+        text-align: center;
+        width: 100%;
+        margin: 0 auto 40px;
+    }
+}

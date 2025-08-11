@@ -1,0 +1,39 @@
+@media only screen and (max-width: 767px) {
+
+    .home-card {
+        padding: 20px;
+    }
+
+    .card-list {
+        display: block;
+    }
+
+    .card {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        height: auto;
+        border-radius: 20px;
+        padding: 20px 20px;
+        width: 90%;
+        margin-bottom: 20px;
+    }
+}
+
+
+@media only screen and (min-width:768px) and (max-width:1024px){
+    .card-list {
+        display: grid;
+        align-items: center;
+        gap: 20px;
+        grid-template-columns: repeat(2, 1fr); 
+    }
+    .home-card {
+        padding: 40px 40px;
+        text-align: center;
+    }
+
+    .card {
+        width: 85%;
+    }
+}

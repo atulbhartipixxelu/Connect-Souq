@@ -1,0 +1,81 @@
+.BusinessPartner {
+    border-radius: 17.78px;
+    background: #F9F6FF;
+    width: 46%;
+    padding: 40px 30px;
+}
+.interView_Network {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 40px;
+}
+.business-partner-header h2 {
+    color: #151414;
+    font-weight: 500;
+    margin: 10px 0;
+}
+.business-partner-header p.subtitle {
+    color: #151414;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 31px;
+    margin-bottom: 10px;
+}
+.business-partner-steps {
+    border-radius: 17.789px;
+    border: 1px solid #FFF;
+    background: rgba(255, 255, 255, 0.13);
+    box-shadow: 0px 0px 9px 0px rgba(0, 0, 0, 0.05);
+    backdrop-filter: blur(7px);
+    padding: 20px;
+    margin: 15px 0 25px;
+}
+.business-partner-steps .step-item li {
+    color: #444;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 31px;
+    margin-bottom: 10px;
+}
+.business-partner-steps .step-item ul {
+    padding: 0 15px;
+}
+.business-partner-steps .step-item li::marker {
+    color: #9B63FF;
+}
+.business-partner-footer p {
+    color: #9B63FF;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 31px;
+    margin-top: 20px;
+}
+
+.profile-slider {
+    overflow: hidden; 
+    position: relative;
+    width: 100%; 
+
+}
+.profile-slider .slider-track {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%; 
+    gap: 10px;
+}
+
+.business-partner-steps ul {
+    padding: 0px 25px;
+}
+.business-partner-steps ul li {
+    color: #444;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 31px;
+    padding-bottom: 10px;
+}
+.business-partner-steps ul li::marker {
+    color: #9B63FF;;
+}

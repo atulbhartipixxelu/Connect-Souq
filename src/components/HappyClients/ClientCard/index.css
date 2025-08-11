@@ -1,0 +1,53 @@
+.happycard {
+    background-color: white;
+    border-radius: 10px;
+    padding: 60px 30px 30px;
+    background: url('../../../assets/images/happy-images/banner_testimaonial.svg');
+    background-size: cover;
+}
+.happycard-1 {
+    display: flex;
+    justify-content: space-between;
+}
+.happycard-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.happycard-2 p {
+    color: rgba(105, 105, 105, 1);
+    font-size: 16px;
+    line-height: 25px;
+    font-weight: 200;
+    padding: 10px 0px;
+}
+
+.happy-span {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.happy-span span{
+    color: rgba(105, 105, 105, 1);
+    font-size: 16px;
+    font-weight: 200;
+}
+
+img.happycard-image {
+    width: 35%;
+}
+
+img.happycard-icon {
+    width: 70%;
+}
+
+.star-rating {
+    display: flex;
+    gap: 5px;
+}
+
+img.happycard-rating-image {
+    width: 3%;
+}
+

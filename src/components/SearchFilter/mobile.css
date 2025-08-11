@@ -1,0 +1,19 @@
+@media only screen and (max-width:767px){
+    .search-filter {
+        padding: 40px;
+        min-height: 0px;
+    
+    }
+
+    .info_filter_ftt {
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+    .filter-button {
+        width: 100%;
+    }
+    .search-box {
+        width: 90%;
+    }
+}

@@ -1,0 +1,67 @@
+.overview {
+    display: flex;
+    gap: 50px;
+    padding: 80px 100px;
+}
+
+.overview-1 {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.overview-2 {
+    width: 50%;
+    position: relative;
+}
+
+.overview-2 img:nth-child(1) {
+    width: 100%;
+}
+
+.overview-2 img:nth-child(2) {
+    position: absolute;
+    top: 20%;
+    right: 34%;
+    width: 33%;
+}
+
+.overview-2 img:nth-child(3) {
+    position: absolute;
+    top: 29%;
+    right: 40%;
+    width: 21%;
+    animation: rotate 15s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.overview-1 textarea {
+    width: 87%;
+    height: 180px;
+    border: 1px solid rgba(225, 225, 225, 1);
+    border-radius: 5px;
+    background: rgba(250, 250, 250, 1);
+    padding: 20px;
+    outline: 0;
+}
+
+.width-100{
+    width: 200px !important;
+}
+
+.overview-1 button.button.width-100 {
+    margin-top: 15px;
+}
+
+.overview-1 p {
+    padding-right: 40px;
+}

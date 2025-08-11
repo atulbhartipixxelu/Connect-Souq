@@ -1,0 +1,44 @@
+.G_Pavilion {
+    padding: 40px 30px;
+    background-color: #FFF1F8;
+}
+
+.G_Pavilion_content {
+    margin-bottom: 20px;
+}
+
+.G_Pavilion_content p.description {
+    margin-bottom: 25px;
+}
+
+.G_Pavilion .profile-sliders {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.G_Pavilion .profile-slider {
+    overflow: hidden; 
+    width: 100%; 
+}
+
+.G_Pavilion .slider-track {
+    display: flex; 
+}
+
+.G_Pavilion .profile-img {
+    width: 60px; 
+    height: 60px;
+    margin: 0;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Media Query to handle responsiveness */
+@media (max-width: 768px) {
+    .G_Pavilion .profile-img {
+        width: 35px;
+        height: 35px;
+    }
+}

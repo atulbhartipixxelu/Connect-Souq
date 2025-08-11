@@ -1,0 +1,15 @@
+.world_map {
+    padding: 100px 100px 40px 100px;
+}
+.world_description {
+    text-align: center;
+    width: 40%;
+    margin: 0 auto 50px;
+}
+.map_location img {
+    width: 100%;
+}
+.world-event {
+    margin: 50px 0 0 0;
+    display: block;
+}
